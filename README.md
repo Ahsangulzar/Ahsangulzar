@@ -149,6 +149,10 @@ Digital agency for web development, SEO, social media marketing and AI automatio
 
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/Ahsangulzar/Ahsangulzar/main/assets/tech-icons.svg" alt="Animated technology icons: Python, JavaScript, HTML5, CSS3, WordPress, Shopify, Git and AI Agents" width="100%" />
+
+<br><br>
+
 <img src="https://skillicons.dev/icons?i=py,js,html,css,wordpress,git,github,vscode,md&perline=9" alt="Python, JavaScript, HTML, CSS, WordPress, Git, GitHub, VS Code and Markdown" />
 
 <br><br>
@@ -185,13 +189,9 @@ Digital agency for web development, SEO, social media marketing and AI automatio
 
 <img src="https://github-trophies.vercel.app/?username=Ahsangulzar&theme=tokyonight&no-frame=true&column=4&title=LongTimeUser,Commits,PullRequest,Repositories" alt="GitHub trophies" />
 
-### 🐍 Watch the snake eat my contributions
+### 💻 Matrix terminal
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahsangulzar/Ahsangulzar/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ahsangulzar/Ahsangulzar/output/github-contribution-grid-snake.svg" />
-  <img alt="Snake animation eating Muhammad Ahsan Gulzar's GitHub contributions" src="https://raw.githubusercontent.com/Ahsangulzar/Ahsangulzar/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
+<img src="https://raw.githubusercontent.com/Ahsangulzar/Ahsangulzar/main/assets/matrix-terminal.svg" alt="Animated matrix terminal showing Muhammad Ahsan Gulzar and his products" width="100%" />
 
 </div>
 
