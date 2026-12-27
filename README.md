@@ -7,6 +7,7 @@
 [![SPRINT DIGITALS](https://img.shields.io/badge/SPRINT%20DIGITALS-sprintdigitals.com-071E2A?style=for-the-badge&labelColor=03121A&logo=googlechrome&logoColor=45D6F5)](https://sprintdigitals.com)
 [![ClaimsMD](https://img.shields.io/badge/ClaimsMD-claimsmd.net-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](https://claimsmd.net/)
 [![AETHRON](https://img.shields.io/badge/AETHRON-Live%20Site-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](https://ahsangulzar.github.io/AETHRON/)
+[![Facebook](https://img.shields.io/badge/Facebook-muhammadahsangulzar-071E2A?style=for-the-badge&labelColor=03121A&logo=facebook&logoColor=45D6F5)](https://www.facebook.com/muhammadahsangulzar)
 [![GitHub](https://img.shields.io/badge/GitHub-Ahsangulzar-071E2A?style=for-the-badge&labelColor=03121A&logo=github&logoColor=45D6F5)](https://github.com/Ahsangulzar)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Ahsangulzar&label=Profile%20views&color=0E7C96&style=for-the-badge)
@@ -52,6 +53,8 @@ Alongside client work, I build my own products: AI assistants and practical mana
 
 ## ⭐ Featured projects
 
+Pinned now: **AETHRON** and **HostelLite**. Remaining pin slots are reserved for the upcoming software repositories — **School Management, Employee Management, Pharmacy Management** (built) and **Inventory Management** (coming soon) — which will be linked and pinned here as they are uploaded.
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -77,7 +80,7 @@ Rooms, beds, residents, pro-rated monthly fees and overdue tracking for small ho
 ### 🎓 School Management
 Everyday school administration organised in one place, replacing paperwork and scattered spreadsheets.
 
-![Built](https://img.shields.io/badge/Status-Built-071E2A?style=flat-square&labelColor=03121A)
+![Built](https://img.shields.io/badge/Status-Built-071E2A?style=flat-square&labelColor=03121A) ![Repository](https://img.shields.io/badge/Repository-Uploading%20Soon-071E2A?style=flat-square&labelColor=03121A)
 
 </td>
 <td width="50%" valign="top">
@@ -85,7 +88,7 @@ Everyday school administration organised in one place, replacing paperwork and s
 ### 👥 Employee Management
 Employee records and team administration, kept organised for growing businesses.
 
-![Built](https://img.shields.io/badge/Status-Built-071E2A?style=flat-square&labelColor=03121A)
+![Built](https://img.shields.io/badge/Status-Built-071E2A?style=flat-square&labelColor=03121A) ![Repository](https://img.shields.io/badge/Repository-Uploading%20Soon-071E2A?style=flat-square&labelColor=03121A)
 
 </td>
 </tr>
@@ -95,7 +98,7 @@ Employee records and team administration, kept organised for growing businesses.
 ### 💊 Pharmacy Management
 Day-to-day pharmacy operations, managed more efficiently.
 
-![Built](https://img.shields.io/badge/Status-Built-071E2A?style=flat-square&labelColor=03121A)
+![Built](https://img.shields.io/badge/Status-Built-071E2A?style=flat-square&labelColor=03121A) ![Repository](https://img.shields.io/badge/Repository-Uploading%20Soon-071E2A?style=flat-square&labelColor=03121A)
 
 </td>
 <td width="50%" valign="top">
@@ -103,7 +106,7 @@ Day-to-day pharmacy operations, managed more efficiently.
 ### 📦 Inventory Management
 Stock tracking with confidence — the next addition to the management software lineup.
 
-![Coming soon](https://img.shields.io/badge/Status-Coming%20Soon-071E2A?style=flat-square&labelColor=03121A)
+![Coming soon](https://img.shields.io/badge/Status-Coming%20Soon-071E2A?style=flat-square&labelColor=03121A) ![Repository](https://img.shields.io/badge/Repository-Reserved-071E2A?style=flat-square&labelColor=03121A)
 
 </td>
 </tr>
@@ -192,13 +195,32 @@ Digital agency for web development, SEO, social media marketing and AI automatio
 
 ---
 
-## 📫 Let's connect
+## 📫 Contact
 
 <div align="center">
 
+[![Email SPRINT DIGITALS](https://img.shields.io/badge/Email-info%40sprintdigitals.com-071E2A?style=for-the-badge&labelColor=03121A&logo=gmail&logoColor=45D6F5)](mailto:info@sprintdigitals.com)
+[![Email ClaimsMD](https://img.shields.io/badge/Email-info%40claimsmd.net-071E2A?style=for-the-badge&labelColor=03121A&logo=gmail&logoColor=45D6F5)](mailto:info@claimsmd.net)
+[![Business phone](https://img.shields.io/badge/Business%20Phone-%2B1%20732%20314%203417-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](tel:+17323143417)
+[![Local phone](https://img.shields.io/badge/Local%20Phone-%2B92%20316%204796118-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](tel:+923164796118)
+
 [![SPRINT DIGITALS](https://img.shields.io/badge/SPRINT%20DIGITALS-sprintdigitals.com-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](https://sprintdigitals.com)
 [![ClaimsMD](https://img.shields.io/badge/ClaimsMD-claimsmd.net-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](https://claimsmd.net/)
+[![Facebook](https://img.shields.io/badge/Facebook-muhammadahsangulzar-071E2A?style=for-the-badge&labelColor=03121A&logo=facebook&logoColor=45D6F5)](https://www.facebook.com/muhammadahsangulzar)
 [![GitHub](https://img.shields.io/badge/GitHub-%40Ahsangulzar-071E2A?style=for-the-badge&labelColor=03121A&logo=github&logoColor=45D6F5)](https://github.com/Ahsangulzar)
+
+</div>
+
+| Channel | Contact |
+| --- | --- |
+| 📧 **SPRINT DIGITALS email** | [info@sprintdigitals.com](mailto:info@sprintdigitals.com) |
+| 📧 **ClaimsMD email** | [info@claimsmd.net](mailto:info@claimsmd.net) |
+| 📞 **Business phone** | [+1 732-314-3417](tel:+17323143417) |
+| 📱 **Local phone** | [+92 316-4796118](tel:+923164796118) |
+| 🌐 **Websites** | [sprintdigitals.com](https://sprintdigitals.com) · [claimsmd.net](https://claimsmd.net/) |
+| 👥 **Facebook** | [facebook.com/muhammadahsangulzar](https://www.facebook.com/muhammadahsangulzar) |
+
+<div align="center">
 
 *Building products, growing businesses, and making AI useful for everyone.*
 
