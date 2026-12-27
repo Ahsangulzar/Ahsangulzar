@@ -2,13 +2,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:6D28D9,100:00B4DB&height=230&section=header&text=Muhammad%20Ahsan%20Gulzar&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=CEO%20at%20SPRINT%20DIGITALS%20-%20AI%20and%20Business%20Software&descSize=18&descAlignY=60&animation=fadeIn" alt="Muhammad Ahsan Gulzar — CEO at SPRINT DIGITALS" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=0A66C2&center=true&vCenter=true&width=760&height=42&lines=CEO+at+SPRINT+DIGITALS+%F0%9F%9A%80;Building+AETHRON+%E2%80%94+a+16-agent+AI+assistant+%F0%9F%A4%96;School+%7C+Employee+%7C+Pharmacy+Management+%F0%9F%A7%A9;Inventory+Management+coming+soon+%F0%9F%94%9C;Web+%7C+SEO+%7C+Social+Media+%7C+AI+Automation+%E2%9A%A1" alt="CEO at SPRINT DIGITALS; building AETHRON and management software" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=0A66C2&center=true&vCenter=true&width=760&height=42&lines=CEO+at+SPRINT+DIGITALS+%F0%9F%9A%80;ClaimsMD+%E2%80%94+Medical+Billing+and+RCM+%F0%9F%8F%A5;Building+AETHRON+%E2%80%94+a+16-agent+AI+assistant+%F0%9F%A4%96;School+%7C+Employee+%7C+Pharmacy+Management+%F0%9F%A7%A9;Inventory+Management+coming+soon+%F0%9F%94%9C;Web+%7C+SEO+%7C+Social+Media+%7C+AI+Automation+%E2%9A%A1" alt="CEO at SPRINT DIGITALS; ClaimsMD medical billing and RCM; building AETHRON and management software" />
 
 [![Website](https://img.shields.io/badge/Website-sprintdigitals.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sprintdigitals.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Ahsangulzar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ahsangulzar)
 ![Profile views](https://komarev.com/ghpvc/?username=Ahsangulzar&label=Profile%20views&color=6D28D9&style=for-the-badge)
 
 ![CEO](https://img.shields.io/badge/%F0%9F%91%94-CEO-0A66C2?style=flat-square)
+![ClaimsMD](https://img.shields.io/badge/%F0%9F%8F%A5-ClaimsMD%20%C2%B7%20Medical%20Billing%20%26%20RCM-0E7490?style=flat-square)
 ![AI Agents](https://img.shields.io/badge/%F0%9F%A4%96-AI%20Agents-6D28D9?style=flat-square)
 ![Business Software](https://img.shields.io/badge/%F0%9F%A7%A9-Business%20Software-00B4DB?style=flat-square)
 ![Open Source](https://img.shields.io/badge/%F0%9F%8C%90-Open%20Source-2EA44F?style=flat-square)
@@ -21,16 +22,17 @@
 
 ## 👋 About me
 
-I'm **Muhammad Ahsan Gulzar**, CEO of **[SPRINT DIGITALS](https://sprintdigitals.com)** — a digital agency helping local and growing businesses turn visitors into customers through fast websites, search visibility, social media and smart automation.
+I'm **Muhammad Ahsan Gulzar**, CEO of **[SPRINT DIGITALS](https://sprintdigitals.com)** — a digital agency helping local and growing businesses turn visitors into customers through fast websites, search visibility, social media and smart automation. I'm also behind **ClaimsMD**, a medical billing and revenue cycle management (RCM) company supporting healthcare providers.
 
 Alongside client work, I build my own products: AI assistants and practical management software for everyday organisations, with a focus on tools that are useful, affordable and easy to use.
 
 - 🏢 **CEO** at [SPRINT DIGITALS](https://sprintdigitals.com)
+- 🏥 **ClaimsMD** — medical billing and revenue cycle management (RCM)
 - 🤖 Building **[AETHRON](https://github.com/Ahsangulzar/AETHRON)** — a personal AI assistant with a voice and 16 agents
 - 🏠 Building **HostelOS** and its open-source toolkit, [HostelLite](https://github.com/Ahsangulzar/hostel-lite)
 - 🧩 Built **School Management**, **Employee Management** and **Pharmacy Management** software
 - 🔜 **Inventory Management** software is next in the lineup — coming soon
-- 💬 Ask me about **AI automation, business software, web development, SEO and digital growth**
+- 💬 Ask me about **AI automation, business software, medical billing / RCM, web development, SEO and digital growth**
 - 🌐 Find me at **[sprintdigitals.com](https://sprintdigitals.com)**
 
 ---
@@ -45,8 +47,15 @@ Alongside client work, I build my own products: AI assistants and practical mana
 | 👥 **Employee Management** | Employee records and team administration, kept organised | ![Built](https://img.shields.io/badge/%E2%9C%85-Built-0A66C2?style=flat-square) |
 | 💊 **Pharmacy Management** | Day-to-day pharmacy operations, managed more efficiently | ![Built](https://img.shields.io/badge/%E2%9C%85-Built-0A66C2?style=flat-square) |
 | 📦 **Inventory Management** | Stock tracking with confidence — the next addition to the lineup | ![Coming soon](https://img.shields.io/badge/%F0%9F%94%9C-Coming%20soon-F59E0B?style=flat-square) |
+| 🏥 **ClaimsMD** | Medical billing and revenue cycle management (RCM) company supporting healthcare providers | ![Company](https://img.shields.io/badge/%F0%9F%8F%A5-Company-0E7490?style=flat-square) |
 
 > 💡 Interested in management software for your school, pharmacy or business? Get in touch via **[sprintdigitals.com](https://sprintdigitals.com)**.
+
+---
+
+## 🏥 ClaimsMD — Medical Billing & RCM
+
+**ClaimsMD** is a medical billing and **revenue cycle management (RCM)** company, helping healthcare providers streamline their billing processes and manage their revenue cycle with greater accuracy and efficiency — so practices can focus more on patient care and less on paperwork.
 
 ---
 
@@ -76,7 +85,7 @@ Alongside client work, I build my own products: AI assistants and practical mana
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-**Focus areas:** 🤖 AI agents & automation · 🧩 Business management software · 🌐 Web development · 🛒 E-commerce · 🔍 SEO · 📱 Digital marketing
+**Focus areas:** 🤖 AI agents & automation · 🧩 Business management software · 🏥 Medical billing / RCM · 🌐 Web development · 🛒 E-commerce · 🔍 SEO · 📱 Digital marketing
 
 </div>
 
