@@ -50,16 +50,11 @@
     <path d="M0 274 C 240 240, 420 300, 660 270 C 880 242, 1010 292, 1200 258 L1200 320 L0 320 Z" fill="#45d6f5" opacity="0.07"/>
     <path d="M0 296 C 280 264, 470 312, 720 288 C 930 266, 1040 302, 1200 284 L1200 320 L0 320 Z" fill="#19b8ce" opacity="0.09"/>
     <g font-family="Rajdhani, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
-      <text x="600" y="66" font-size="18" font-weight="600" letter-spacing="8" fill="#45d6f5">THANKS FOR VISITING</text>
-      <text x="600" y="128" font-size="54" font-weight="600" letter-spacing="1" fill="#eaf7fb">Muhammad Ahsan Gulzar</text>
-      <text x="600" y="168" font-size="23" font-weight="400" letter-spacing="1" fill="#9fc3d1">CEO of SPRINT DIGITALS &amp; ClaimsMD</text>
+      <text x="600" y="72" font-size="18" font-weight="600" letter-spacing="8" fill="#45d6f5">THANKS FOR VISITING</text>
+      <text x="600" y="138" font-size="56" font-weight="600" letter-spacing="1" fill="#eaf7fb">Muhammad Ahsan Gulzar</text>
+      <text x="600" y="180" font-size="24" font-weight="400" letter-spacing="1" fill="#9fc3d1">CEO of SPRINT DIGITALS &amp; ClaimsMD</text>
       <rect x="380" y="204" width="440" height="2" fill="url(#line)"/>
-      <g font-size="16" font-weight="600" letter-spacing="2">
-        <rect x="352" y="230" width="232" height="38" rx="19" fill="#071e2a" fill-opacity="0.72" stroke="#45d6f5" stroke-width="1.4"/>
-        <text x="468" y="255" fill="#eaf7fb">sprintdigitals.com</text>
-        <rect x="616" y="230" width="232" height="38" rx="19" fill="#071e2a" fill-opacity="0.72" stroke="#45d6f5" stroke-width="1.4"/>
-        <text x="732" y="255" fill="#eaf7fb">claimsmd.net</text>
-      </g>
+      <text x="600" y="252" font-size="17" font-weight="600" letter-spacing="5" fill="#45d6f5">AI AGENTS  •  BUSINESS SOFTWARE  •  MEDICAL BILLING</text>
     </g>
   </g>
   <rect width="1198" height="318" x="1" y="1" rx="24" fill="none" stroke="#16465c" stroke-width="2"/>
