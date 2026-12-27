@@ -215,21 +215,9 @@ Medical billing and revenue cycle management (RCM) for healthcare providers.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ahsangulzar/Ahsangulzar/main/assets/contact.svg" alt="Contact Muhammad Ahsan Gulzar by email, phone and Facebook" width="100%" />
+<img src="https://raw.githubusercontent.com/Ahsangulzar/Ahsangulzar/9817053/assets/contact.svg" alt="Contact Muhammad Ahsan Gulzar by email, phone, websites, Facebook and GitHub" width="100%" />
 
-<br>
 
-[![Email SPRINT DIGITALS](https://img.shields.io/badge/Email-info%40sprintdigitals.com-071E2A?style=for-the-badge&labelColor=03121A&logo=gmail&logoColor=45D6F5)](mailto:info@sprintdigitals.com)
-[![Email ClaimsMD](https://img.shields.io/badge/Email-info%40claimsmd.net-071E2A?style=for-the-badge&labelColor=03121A&logo=gmail&logoColor=45D6F5)](mailto:info@claimsmd.net)
-[![Business phone](https://img.shields.io/badge/Business-%2B1%20732%20314%203417-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](tel:+17323143417)
-[![Local phone](https://img.shields.io/badge/Local-%2B92%20316%204796118-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](tel:+923164796118)
-
-[![SPRINT DIGITALS](https://img.shields.io/badge/SPRINT%20DIGITALS-sprintdigitals.com-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](https://sprintdigitals.com)
-[![ClaimsMD](https://img.shields.io/badge/ClaimsMD-claimsmd.net-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](https://claimsmd.net/)
-[![Facebook](https://img.shields.io/badge/Facebook-muhammadahsangulzar-071E2A?style=for-the-badge&labelColor=03121A&logo=facebook&logoColor=45D6F5)](https://www.facebook.com/muhammadahsangulzar)
-[![GitHub](https://img.shields.io/badge/GitHub-%40Ahsangulzar-071E2A?style=for-the-badge&labelColor=03121A&logo=github&logoColor=45D6F5)](https://github.com/Ahsangulzar)
-
-<br><br>
 
 *Building products, growing businesses, and making AI useful for everyone.*
 
