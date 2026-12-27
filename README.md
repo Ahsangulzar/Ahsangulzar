@@ -215,61 +215,24 @@ Medical billing and revenue cycle management (RCM) for healthcare providers.
 
 <div align="center">
 
-<sub>LET'S BUILD SOMETHING THAT MOVES YOUR BUSINESS FORWARD</sub>
+<img src="https://raw.githubusercontent.com/Ahsangulzar/Ahsangulzar/main/assets/contact.svg" alt="Contact Muhammad Ahsan Gulzar by email, phone and Facebook" width="100%" />
 
-</div>
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-
-### 🚀 SPRINT DIGITALS
-Digital growth, web development<br>and AI automation
+<br>
 
 [![Email SPRINT DIGITALS](https://img.shields.io/badge/Email-info%40sprintdigitals.com-071E2A?style=for-the-badge&labelColor=03121A&logo=gmail&logoColor=45D6F5)](mailto:info@sprintdigitals.com)
-
-[![Visit SPRINT DIGITALS](https://img.shields.io/badge/Website-sprintdigitals.com-071E2A?style=for-the-badge&labelColor=03121A&logo=googlechrome&logoColor=45D6F5)](https://sprintdigitals.com)
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### 🏥 ClaimsMD
-Medical billing and revenue<br>cycle management (RCM)
-
 [![Email ClaimsMD](https://img.shields.io/badge/Email-info%40claimsmd.net-071E2A?style=for-the-badge&labelColor=03121A&logo=gmail&logoColor=45D6F5)](mailto:info@claimsmd.net)
-
-[![Visit ClaimsMD](https://img.shields.io/badge/Website-claimsmd.net-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](https://claimsmd.net/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-
-### 📞 Phone
-Business and local lines —<br>tap a badge to call
-
 [![Business phone](https://img.shields.io/badge/Business-%2B1%20732%20314%203417-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](tel:+17323143417)
-
 [![Local phone](https://img.shields.io/badge/Local-%2B92%20316%204796118-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](tel:+923164796118)
 
-</td>
-<td width="50%" align="center" valign="top">
-
-### 👥 Connect
-Follow the journey and<br>the products as they grow
-
+[![SPRINT DIGITALS](https://img.shields.io/badge/SPRINT%20DIGITALS-sprintdigitals.com-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](https://sprintdigitals.com)
+[![ClaimsMD](https://img.shields.io/badge/ClaimsMD-claimsmd.net-071E2A?style=for-the-badge&labelColor=03121A&logoColor=45D6F5)](https://claimsmd.net/)
 [![Facebook](https://img.shields.io/badge/Facebook-muhammadahsangulzar-071E2A?style=for-the-badge&labelColor=03121A&logo=facebook&logoColor=45D6F5)](https://www.facebook.com/muhammadahsangulzar)
-
 [![GitHub](https://img.shields.io/badge/GitHub-%40Ahsangulzar-071E2A?style=for-the-badge&labelColor=03121A&logo=github&logoColor=45D6F5)](https://github.com/Ahsangulzar)
 
-</td>
-</tr>
-</table>
-
-<div align="center">
+<br><br>
 
 *Building products, growing businesses, and making AI useful for everyone.*
 
-<img src="https://raw.githubusercontent.com/Ahsangulzar/Ahsangulzar/main/assets/footer.svg" alt="Thanks for visiting Muhammad Ahsan Gulzar, CEO of SPRINT DIGITALS and ClaimsMD" width="100%" />
+<img src="https://raw.githubusercontent.com/Ahsangulzar/Ahsangulzar/6f84c98/assets/footer.svg" alt="Thanks for visiting Muhammad Ahsan Gulzar, CEO of SPRINT DIGITALS and ClaimsMD" width="100%" />
 
 </div>
