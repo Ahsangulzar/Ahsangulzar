@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" role="img" aria-label="Contact Muhammad Ahsan Gulzar by email, phone and Facebook">
+  <defs>
+    <radialGradient id="glow" cx="0.85" cy="0" r="1.05">
+      <stop offset="0" stop-color="#0e4a63"/>
+      <stop offset="0.45" stop-color="#07293c"/>
+      <stop offset="1" stop-color="#03121a"/>
+    </radialGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#45d6f5" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#45d6f5" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#45d6f5" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#45d6f5" opacity="0.12"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="580" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="580" fill="url(#glow)"/>
+    <rect width="1200" height="580" fill="url(#dots)"/>
+    <g fill="none" stroke="#45d6f5">
+      <circle cx="1088" cy="62" r="92" stroke-width="1.5" opacity="0.30">
+        <animate attributeName="r" values="86;98;86" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1088" cy="62" r="60" stroke-width="2" opacity="0.50" stroke-dasharray="9 13">
+        <animateTransform attributeName="transform" type="rotate" from="0 1088 62" to="360 1088 62" dur="26s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="76" cy="528" r="84" stroke-width="1.5" opacity="0.24"/>
+    </g>
+    <g fill="#45d6f5">
+      <circle cx="238" cy="58" r="3"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="962" cy="132" r="2.6"><animate attributeName="opacity" values="1;0.25;1" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="600" cy="158" r="4.5" transform="rotate(45 600 158)"><animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/></circle>
+    </g>
+    <rect x="-420" y="0" width="340" height="580" fill="url(#shine)" transform="skewX(-18)">
+      <animate attributeName="x" values="-420;1420" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M0 532 C 260 500, 460 556, 720 528 C 930 506, 1040 546, 1200 518 L1200 580 L0 580 Z" fill="#45d6f5" opacity="0.06"/>
+    <g font-family="Rajdhani, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+      <text x="600" y="58" font-size="17" font-weight="600" letter-spacing="8" fill="#45d6f5">GET IN TOUCH</text>
+      <text x="600" y="114" font-size="52" font-weight="600" letter-spacing="1" fill="#eaf7fb">Let's Connect</text>
+      <text x="600" y="146" font-size="20" fill="#9fc3d1">Let's build something that moves your business forward</text>
+    </g>
+    <g font-family="Rajdhani, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3.2s" repeatCount="indefinite"/><rect x="64" y="182" width="524" height="104" rx="20" fill="#071e2a" fill-opacity="0.80" stroke="#16465c" stroke-width="1.6"/><rect x="64" y="182" width="5" height="104" rx="2.5" fill="#45d6f5"/><circle cx="126" cy="234" r="27" fill="none" stroke="#45d6f5" stroke-width="1.6"/><text x="126" y="245" text-anchor="middle" font-size="26" fill="#45d6f5">✉</text><text x="172" y="222" font-size="15" font-weight="600" letter-spacing="4" fill="#45d6f5">SPRINT DIGITALS — EMAIL</text><text x="172" y="258" font-size="26" font-weight="600" fill="#eaf7fb">info@sprintdigitals.com</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 -4;0 0;0 -4" dur="3.6s" repeatCount="indefinite"/><rect x="612" y="182" width="524" height="104" rx="20" fill="#071e2a" fill-opacity="0.80" stroke="#16465c" stroke-width="1.6"/><rect x="612" y="182" width="5" height="104" rx="2.5" fill="#45d6f5"/><circle cx="674" cy="234" r="27" fill="none" stroke="#45d6f5" stroke-width="1.6"/><text x="674" y="245" text-anchor="middle" font-size="26" fill="#45d6f5">✉</text><text x="720" y="222" font-size="15" font-weight="600" letter-spacing="4" fill="#45d6f5">ClaimsMD — EMAIL</text><text x="720" y="258" font-size="26" font-weight="600" fill="#eaf7fb">info@claimsmd.net</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 -3;0 1;0 -3" dur="3.4s" repeatCount="indefinite"/><rect x="64" y="306" width="524" height="104" rx="20" fill="#071e2a" fill-opacity="0.80" stroke="#16465c" stroke-width="1.6"/><rect x="64" y="306" width="5" height="104" rx="2.5" fill="#45d6f5"/><circle cx="126" cy="358" r="27" fill="none" stroke="#45d6f5" stroke-width="1.6"/><text x="126" y="369" text-anchor="middle" font-size="25" fill="#45d6f5">☎</text><text x="172" y="346" font-size="15" font-weight="600" letter-spacing="4" fill="#45d6f5">BUSINESS PHONE</text><text x="172" y="382" font-size="28" font-weight="600" letter-spacing="1" fill="#eaf7fb">+1 732-314-3417</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3s" begin="-0.8s" repeatCount="indefinite"/><rect x="612" y="306" width="524" height="104" rx="20" fill="#071e2a" fill-opacity="0.80" stroke="#16465c" stroke-width="1.6"/><rect x="612" y="306" width="5" height="104" rx="2.5" fill="#45d6f5"/><circle cx="674" cy="358" r="27" fill="none" stroke="#45d6f5" stroke-width="1.6"/><text x="674" y="369" text-anchor="middle" font-size="25" fill="#45d6f5">☎</text><text x="720" y="346" font-size="15" font-weight="600" letter-spacing="4" fill="#45d6f5">LOCAL PHONE</text><text x="720" y="382" font-size="28" font-weight="600" letter-spacing="1" fill="#eaf7fb">+92 316-4796118</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3.8s" begin="-1.4s" repeatCount="indefinite"/><rect x="64" y="430" width="524" height="104" rx="20" fill="#071e2a" fill-opacity="0.80" stroke="#16465c" stroke-width="1.6"/><rect x="64" y="430" width="5" height="104" rx="2.5" fill="#45d6f5"/><circle cx="126" cy="482" r="27" fill="none" stroke="#45d6f5" stroke-width="1.6"/><text x="126" y="494" text-anchor="middle" font-size="30" font-weight="700" fill="#45d6f5">f</text><text x="172" y="470" font-size="15" font-weight="600" letter-spacing="4" fill="#45d6f5">FACEBOOK</text><text x="172" y="504" font-size="23" font-weight="600" fill="#eaf7fb">facebook.com/muhammadahsangulzar</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 -4;0 0;0 -4" dur="3.3s" begin="-0.5s" repeatCount="indefinite"/><rect x="612" y="430" width="524" height="104" rx="20" fill="#071e2a" fill-opacity="0.80" stroke="#16465c" stroke-width="1.6"/><rect x="612" y="430" width="5" height="104" rx="2.5" fill="#45d6f5"/><circle cx="674" cy="482" r="27" fill="none" stroke="#45d6f5" stroke-width="1.6"/><text x="674" y="493" text-anchor="middle" font-size="24" fill="#45d6f5">◆</text><text x="720" y="470" font-size="15" font-weight="600" letter-spacing="4" fill="#45d6f5">MUHAMMAD AHSAN GULZAR</text><text x="720" y="504" font-size="23" font-weight="600" fill="#eaf7fb">CEO, SPRINT DIGITALS &amp; ClaimsMD</text></g>
+    </g>
+  </g>
+  <rect width="1198" height="578" x="1" y="1" rx="24" fill="none" stroke="#16465c" stroke-width="2"/>
+</svg>
